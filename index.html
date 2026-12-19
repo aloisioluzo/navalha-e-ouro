@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navalha & Ouro - A melhor Barbearia da Região</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="shortcut icon"
+      href="./assets/img/navalha-e-ouro.ico"
+      type="image/x-icon"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header section -->
+    <header class="main-header">
+      <div class="logo-header">
+        <!-- Logo -->
+        <a href="#"
+          ><img
+            src="./assets/img/navalha-e-ouro-logo.png"
+            alt="Navalha & Ouro Logo"
+            title="Navalha de Ouro"
+        /></a>
+        <div class="alinhamento">
+          <button
+            class="btn-menu"
+            id="btn-menu"
+            aria-label="Abrir menu"
+            aria-expanded="false"
+          >
+            ☰
+          </button>
+          <nav aria-label="Menu Principal" id="menu">
+            <ul>
+              <li><a href="/">Inicio</a></li>
+              <li><a href="#service">Serviço e Preços</a></li>
+              <li><a href="#gallery">Galeria</a></li>
+              <li><a href="#testimony">Testemunhos</a></li>
+              <li><a href="#location">Localização & Horários</a></li>
+              <li class="btn-whatsapp"><a href="#">Agendar no Whatsapp</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <!-- Ends Logo and menu header -->
+      <!-- Second part of header barbershop-->
+      <div class="barber-header flex-column">
+        <div class="barber-presentation-header">
+          <h1>Tradição, estilo e precisão</h1>
+          <h2>Barberia clássica e premium no coração da cidade.</h2>
+          <p>
+            Cortes de cabelo, barba e cuidados premium. Experiência tradicional
+            com acabamento perfeito para o homem moderno.
+          </p>
+          <div class="barber-presention-buttons-header flex-column">
+            <button class="btn btn-whatsapp">
+              Agendar Horário no WhatsApp
+            </button>
+            <a class="btn btn-service" href="#servico">Ver Serviços e Preços</a>
+          </div>
+        </div>
+        <!--barber-presentation-header-->
+        <figure class="presentation-header">
+          <img
+            src="./assets/img/barbearia-navalha-e-ouro.png"
+            alt="Nosso Local Barberia Navalha e Ouro"
+          />
+        </figure>
+      </div>
+      <!--Ends header barbershop-->
+    </header>
+    <main class="container-main-barber">
+      <div class="card-container">
+        <section class="card-barber">
+          <h2>Serviços Premium</h2>
+          <p>Cortes, barba e tratamentos exclusivos</p>
+        </section>
+        <!--Ends card-barber-->
+        <section class="card-barber">
+          <h2>Preços Transparentes</h2>
+          <p>Tabela clara, sem taxas escondidas</p>
+        </section>
+        <!--Ends card-barber-->
+        <section class="card-barber">
+          <h2>Atendimento de Excelência</h2>
+          <p>Profissionais especializados e ambiente refinado</p>
+        </section>
+      </div>
+      <!--Ends card-barber-->
+
+      <!-- div card-container -->      
+      <div class="container-service-barber">
+        <section
+          id="service"
+          class="service-barber"
+          aria-labelledby="service-title"
+        >
+          <h2 id="service-title" class="golden">Serviços e Preços</h2>
+          <dl>
+            <!--container-->
+            <dt>Corte Masculino</dt>
+            <!--drescription term-->
+            <dd>
+              Clássico, Fade ou Moderno <span class="golden">R$ 55</span>
+            </dd>
+            <!--description details-->
+
+            <dt>Barba Completa</dt>
+            <!--drescription term-->
+            <dd>
+              Toalha quente, modelagem e finalização
+              <span class="golden">R$ 40</span>
+            </dd>
+            <!--description details-->
+
+            <dt>Combo Corte + Barba</dt>
+            <!--drescription term-->
+            <dd>
+              Combo completo com desconto especial
+              <span class="golden">R$ 90</span>
+            </dd>
+            <!--description details-->
+          </dl>
+        </section>
+        <!--ends service-barber-->
+        <section
+          id="location"
+          class="location-barber"
+          aria-labelledby="location-title"
+        >
+          <h2 id="location-title" class="golden">Localização & Horários</h2>
+          <address>Rua: das Flores, 123 - Centro - Hortolândia - SP</address>
+          <h3 class="golden">Funcionamento</h3>
+          <dl>
+            <dt>Segunda a Sexta</dt>
+            <dd>
+              <time datetime="09:00">09h</time> às
+              <time datetime="19:00">19h</time>
+            </dd>
+
+            <dt>Sábado</dt>
+            <dd>
+              <time datetime="09:00">09h</time> às
+              <time datetime="15:00">15h</time>
+            </dd>
+
+            <dt>Domingo</dt>
+            <dd>Fechado</dd>
+          </dl>
+        </section>
+        <!-- ends location-barber-->
+      </div>
+      <section id="gallery" aria-labelledby="gallery-title">
+        <h2 id="gallery-title" class="golden">Galeria</h2>
+        <div class="gallery-figures-container">
+        <figure>
+          <img
+            src="./assets/img/barbearia-navalha-e-ouro.png"
+            alt="Nosso trabalho"
+          />
+        </figure>
+        <figure><img src="./assets/img/gallery2.png" alt="Corte" /></figure>
+        <figure>
+          <img src="./assets/img/gallery3.jpg" alt="Corte Profissional" />
+        </figure>
+        </div>
+        <!-- Ends of gallery-figures-container -->
+      </section>
+      <!--end galeria-->
+      <section id="testimony" aria-labelledby="testimony-title">
+        <h2 id="testimony-title" class="golden">O que nossos clientes dizem</h2>
+        <div class="testimony-list">
+          <figure class="testimony-card">
+            <blockquote>
+              <p>
+                "Melhor corte que já fiz na cidade. Atendimento pontual e
+                ambiente excelente."
+              </p>
+            </blockquote>
+            <figcaption>- Carlos Eduardo, cliente desde 2024</figcaption>
+          </figure>
+
+          <figure class="testimony-card">
+            <blockquote>
+              <p>
+                "Atendimento profissional. O melhor que já fui até hoje e
+                ambiente incrivel"
+              </p>
+            </blockquote>
+            <figcaption>- Jonas Silva</figcaption>
+          </figure>
+
+          <figure class="testimony-card">
+            <blockquote>
+              <p>
+                "A barba com toalha quente é sensacional. Recomendo demais!"
+              </p>
+            </blockquote>
+            <figcaption>- Rafael Mendes</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-content-barber">
+        <!-- Identidade -->
+        <div class="footer-navarro-e-ouro">
+          <a href="/" class="golden">Navarro & Ouro - Barbearia</a>
+          <p>Seu bem estar consigo mesmo é a nossa meta</p>
+        </div>
+        <!--Links rapido-->
+        <nav aria-label="Links do rodapé">
+          <h2 class="golden">Navegação</h2>
+          <ul>
+            <li><a href="#service">Serviços</a></li>
+            <li><a href="#gallery">Galeria</a></li>
+            <li><a href="#testimony">Testemunha</a></li>
+          </ul>
+        </nav>
+
+        <!--Contato-->
+        <div class="contact-footer">
+          <h2 class="golden">Contato</h2>
+          <address>
+            <a href="tel:+5519999999999" class="golden">(19)99999-9999</a><br />
+            <a href="mailto:contato@navarroeouro.com" class="golden"
+              >contato@navarroeouro.com</a
+            ><br />
+            Rua: das Flores, 123 - Centro - Hortolândia - SP
+          </address>
+        </div>
+      </div>
+
+      <!-- barra inferior-->
+      <div class="footer-base">
+        <p class="golden">
+          Navalha & Ouro - Barberia Premium - Instagram: @navalhaeouro
+        </p>
+        <p>&copy;2024 Navalha & Ouro - Todos os direitos reservados</p>
+      </div>
+    </footer>
+    <!-- Ends container-main-barber-->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
